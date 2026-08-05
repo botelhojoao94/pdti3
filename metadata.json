@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Gestão PDTI/PETI - Ministério da Defesa",
+  "description": "Sistema para cadastro, acompanhamento, priorização e gestão de iniciativas de TI alinhadas ao PDTI e PETI (2024-2027) do Ministério da Defesa",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
